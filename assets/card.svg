@@ -50,7 +50,7 @@
 
   <g class="f" style="animation-delay:.6s">
     <text class="lbl" x="64" y="500">Activity</text>
-    <text class="num" x="64" y="566" fill="#f5f5f7">1728<tspan class="unit"></tspan></text>
+    <text class="num" x="64" y="566" fill="#f5f5f7">1747<tspan class="unit"></tspan></text>
   <text class="lbl" x="64" y="596">contributions</text>
     <text class="num" x="270" y="566" fill="#f5f5f7">0<tspan class="unit"> days</tspan></text>
   <text class="lbl" x="270" y="596">current streak</text>
@@ -67,21 +67,21 @@
   <rect class="bar" style="animation-delay:0.950s" x="802.2" y="580.0" width="10.0" height="10.0" rx="5.0" fill="#21262d"/>
   <rect class="bar" style="animation-delay:0.975s" x="819.3" y="580.0" width="10.0" height="10.0" rx="5.0" fill="#21262d"/>
   <rect class="bar" style="animation-delay:1.000s" x="836.3" y="580.0" width="10.0" height="10.0" rx="5.0" fill="#21262d"/>
-  <rect class="bar" style="animation-delay:1.025s" x="853.3" y="574.2" width="10.0" height="15.8" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.025s" x="853.3" y="574.0" width="10.0" height="16.0" rx="5.0" fill="url(#bar)"/>
   <rect class="bar" style="animation-delay:1.050s" x="870.4" y="580.0" width="10.0" height="10.0" rx="5.0" fill="#21262d"/>
-  <rect class="bar" style="animation-delay:1.075s" x="887.4" y="573.6" width="10.0" height="16.4" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.100s" x="904.5" y="580.0" width="10.0" height="10.0" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.075s" x="887.4" y="571.3" width="10.0" height="18.7" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.100s" x="904.5" y="580.0" width="10.0" height="10.0" rx="5.0" fill="#21262d"/>
   <rect class="bar" style="animation-delay:1.125s" x="921.5" y="580.0" width="10.0" height="10.0" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.150s" x="938.5" y="577.5" width="10.0" height="12.5" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.175s" x="955.6" y="576.0" width="10.0" height="14.0" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.200s" x="972.6" y="573.0" width="10.0" height="17.0" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.225s" x="989.7" y="531.4" width="10.0" height="58.6" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.250s" x="1006.7" y="554.1" width="10.0" height="35.9" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.150s" x="938.5" y="575.4" width="10.0" height="14.6" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.175s" x="955.6" y="575.1" width="10.0" height="14.9" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.200s" x="972.6" y="573.1" width="10.0" height="16.9" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.225s" x="989.7" y="526.5" width="10.0" height="63.5" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.250s" x="1006.7" y="554.0" width="10.0" height="36.0" rx="5.0" fill="url(#bar)"/>
   <rect class="bar" style="animation-delay:1.275s" x="1023.7" y="520.0" width="10.0" height="70.0" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.300s" x="1040.8" y="559.6" width="10.0" height="30.4" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.325s" x="1057.8" y="565.0" width="10.0" height="25.0" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.350s" x="1074.8" y="567.2" width="10.0" height="22.8" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.375s" x="1091.9" y="557.6" width="10.0" height="32.4" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.400s" x="1108.9" y="536.8" width="10.0" height="53.2" rx="5.0" fill="url(#bar)"/>
-  <rect class="bar" style="animation-delay:1.425s" x="1126.0" y="561.0" width="10.0" height="29.0" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.300s" x="1040.8" y="561.6" width="10.0" height="28.4" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.325s" x="1057.8" y="565.6" width="10.0" height="24.4" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.350s" x="1074.8" y="566.0" width="10.0" height="24.0" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.375s" x="1091.9" y="558.6" width="10.0" height="31.4" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.400s" x="1108.9" y="534.9" width="10.0" height="55.1" rx="5.0" fill="url(#bar)"/>
+  <rect class="bar" style="animation-delay:1.425s" x="1126.0" y="563.5" width="10.0" height="26.5" rx="5.0" fill="url(#bar)"/>
 </svg>
